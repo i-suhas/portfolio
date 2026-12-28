@@ -71,3 +71,4 @@ button[aria-pressed=true]::after{display:none}
 #outcome strong{font-size:28px}.mini,.legend{font-size:12px}
 }
 @media(max-width:365px){.product{font-size:9px;overflow-wrap:anywhere}.legend{gap:4px 10px}}
+@media(max-width:520px){nav{display:grid;grid-template-columns:repeat(2,1fr);border-radius:19px}nav a{padding:8px}}
