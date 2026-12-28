@@ -1,33 +1,15 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Interactive projects | Suhas B M</title>
-<link rel="stylesheet" href="style.css">
-<script defer src="results.js"></script>
-<script defer src="lab.js"></script>
-</head>
+<link rel="stylesheet" href="style.css?v=3">
+<script defer src="results.js"></script><script defer src="lab.js?v=3"></script></head>
 <body>
-<header><a class="brand" href="../index.html">SBM.</a><a href="../index.html#work">← Portfolio</a></header>
+<header><a class="brand" href="../" aria-label="Suhas B M portfolio">SBM.</a>
+<nav aria-label="Project demos"><a href="../inventory/">Inventory</a><a href="#fraudgraph">FraudGraph</a><a href="#rankforge">RankForge</a><a href="#causallift">CausalLift</a></nav>
+<a href="../#work">← Portfolio</a></header>
 <main>
-<nav aria-label="Project demos">
-<a href="#fraudgraph">FraudGraph</a>
-<a href="#rankforge">RankForge</a>
-<a href="#causallift">CausalLift</a>
-<a href="../inventory/index.html">Inventory</a>
-</nav>
-<div class="row"><span class="kicker" id="topic"></span><span class="badge">Synthetic data</span></div>
-<h1></h1>
-<div class="layout">
-<section id="controls" aria-label="Experiment settings"></section>
-<section class="viz" aria-label="Results">
-<div id="chart"></div>
-<div id="outcome" aria-live="polite" aria-atomic="true"></div>
-</section>
-</div>
-<footer><details><summary>How this works</summary><p id="method"></p></details><a id="repo">View Python code</a></footer>
-<p class="footnote">These demos use saved model outputs from simulated data. All interactions run in your browser.</p>
-</main>
-<noscript>Enable JavaScript to explore the three demos.</noscript>
-</body></html>
+<div class="intro"><div class="kicker" id="topic"></div><h1></h1><p id="question"></p></div>
+<section><div id="controls"></div><div id="chart"></div><div id="outcome" role="status" aria-atomic="true"></div></section>
+<footer><span id="source"></span><a href="#" id="repo">View code →</a></footer>
+</main><noscript>Enable JavaScript to explore these projects.</noscript></body></html>
